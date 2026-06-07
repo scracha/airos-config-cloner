@@ -1,0 +1,10 @@
+^C:\USERS\TECH\DOCUMENTS\SPLYNX.LOCAL\VAR\WWW\HTML\AIROS-CONFIG-CLONER\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/tech/Documents/splynx.local/var/www/html/airos-config-cloner -BC:/Users/tech/Documents/splynx.local/var/www/html/airos-config-cloner/build --check-stamp-file C:/Users/tech/Documents/splynx.local/var/www/html/airos-config-cloner/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,8 @@
+{
+  "name": "airos-config-cloner",
+  "version": "1.0.0",
+  "dependencies": [
+    "libssh2",
+    "curl"
+  ]
+}

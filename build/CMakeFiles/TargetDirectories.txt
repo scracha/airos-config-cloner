@@ -1,0 +1,3 @@
+C:/Users/tech/Documents/splynx.local/var/www/html/airos-config-cloner/build/CMakeFiles/airos_cloner.dir
+C:/Users/tech/Documents/splynx.local/var/www/html/airos-config-cloner/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/tech/Documents/splynx.local/var/www/html/airos-config-cloner/build/CMakeFiles/ZERO_CHECK.dir

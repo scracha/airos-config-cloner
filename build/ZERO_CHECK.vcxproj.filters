@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\tech\Documents\splynx.local\var\www\html\airos-config-cloner\build\CMakeFiles\7a282eb70e740d8429721b67c01a13da\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{632B88CD-09C9-3694-A313-5DCE4E927CFF}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
